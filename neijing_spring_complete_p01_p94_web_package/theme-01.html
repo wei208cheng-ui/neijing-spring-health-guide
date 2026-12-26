@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>主題一：春季睡眠與晝夜節律｜《黃帝內經・四季養生法》春季篇</title>
+  <meta name="description" content="從春困、早醒、多夢到睡眠呼吸障礙與臥具環境。整合原典節錄、民眾白話健康飲食建議與醫師臨床衛教話術。" />
+  <meta property="og:title" content="主題一：春季睡眠與晝夜節律｜黃帝內經春季養生衛教" />
+  <meta property="og:description" content="從春困、早醒、多夢到睡眠呼吸障礙與臥具環境" />
+  <meta property="og:image" content="./images/theme-01.jpg" />
+  <meta property="og:type" content="article" />
+  <style>
+:root {
+  --bg: #f6f4ec;
+  --surface: #ffffff;
+  --ink: #222a24;
+  --muted: #566358;
+  --green: #2d5a3f;
+  --green-soft: #e6efe8;
+  --amber: #b36b19;
+  --amber-soft: #fdf3e4;
+  --red: #a63429;
+  --red-soft: #fbeceb;
+  --border: #dde3da;
+  --radius: 16px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.75;
+}
+.container { max-width: 960px; margin: 0 auto; padding: 20px 16px 56px; }
+header.hero {
+  background: linear-gradient(135deg, #285139 0%, #3d7251 100%);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(40,81,57,0.14);
+}
+header.hero .eyebrow {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  opacity: 0.9;
+  margin-bottom: 6px;
+}
+header.hero h1 { margin: 0 0 8px; font-size: clamp(1.55rem, 3.2vw, 2.2rem); line-height: 1.3; }
+header.hero p { margin: 0; opacity: 0.94; font-size: 1rem; }
+.nav-top {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  margin-bottom: 18px;
+}
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 600;
+  padding: 8px 16px; border-radius: 999px; font-size: 0.92rem;
+  background: var(--surface); color: var(--green); border: 1px solid var(--border);
+}
+.btn:hover { background: var(--green-soft); }
+.btn.primary { background: var(--green); color: #fff; border-color: var(--green); }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 22px; margin-bottom: 18px;
+  box-shadow: 0 2px 10px rgba(34,42,36,0.04);
+}
+.card h2 {
+  margin: 0 0 12px; font-size: 1.25rem; color: var(--green);
+  border-left: 4px solid var(--green); padding-left: 10px;
+}
+.card h3 { margin: 16px 0 8px; font-size: 1.05rem; color: #2b3c31; }
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+.theme-card {
+  display: flex; flex-direction: column; text-decoration: none; color: inherit;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); overflow: hidden;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.theme-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(34,42,36,0.08); }
+.theme-card img { width: 100%; height: 155px; object-fit: cover; display: block; }
+.theme-card .body { padding: 14px 16px; }
+.theme-card .tag {
+  display: inline-block; font-size: 0.75rem; font-weight: 700;
+  color: var(--green); background: var(--green-soft);
+  padding: 2px 9px; border-radius: 999px; margin-bottom: 6px;
+}
+.theme-card h3 { margin: 0 0 6px; font-size: 1.05rem; line-height: 1.35; }
+.theme-card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+.hero-img {
+  width: 100%; border-radius: 12px; display: block;
+  border: 1px solid var(--border); margin-bottom: 18px;
+}
+blockquote.classic {
+  margin: 0; padding: 14px 18px; background: #f2efe4;
+  border-left: 4px solid #8a784e; border-radius: 0 10px 10px 0;
+  color: #3d3523; font-size: 0.98rem;
+}
+.doctor-box {
+  background: var(--green-soft); border-radius: 12px; padding: 16px 18px; margin-top: 12px;
+}
+.alert-red {
+  background: var(--red-soft); border-left: 4px solid var(--red);
+  padding: 12px 16px; border-radius: 0 10px 10px 0; margin: 12px 0;
+}
+.alert-amber {
+  background: var(--amber-soft); border-left: 4px solid var(--amber);
+  padding: 12px 16px; border-radius: 0 10px 10px 0; margin: 12px 0;
+}
+.badge {
+  display: inline-block; font-size: 0.78rem; font-weight: 700;
+  padding: 2px 10px; border-radius: 999px; margin-right: 6px;
+}
+.badge.red { background: var(--red); color: #fff; }
+.badge.amber { background: var(--amber); color: #fff; }
+.badge.yellow { background: #c59b1d; color: #fff; }
+ul { padding-left: 20px; margin: 8px 0; }
+li { margin-bottom: 6px; }
+.pager {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin-top: 24px;
+}
+footer.disclaimer {
+  margin-top: 28px; padding: 16px 18px; font-size: 0.86rem; color: var(--muted);
+  background: #eceee8; border-radius: 12px; line-height: 1.6;
+}
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav-top">
+      <a class="btn" href="./index.html">⌂ 返回總覽首頁</a>
+      <span style="color:var(--muted);font-size:0.9rem;">對應原書：第 7–19 頁</span>
+    </div>
+    <header class="hero">
+      <div class="eyebrow">《黃帝內經・四季養生法》春季篇・主題一</div>
+      <h1>春季睡眠與晝夜節律</h1>
+      <p>從春困、早醒、多夢到睡眠呼吸障礙與臥具環境</p>
+    </header>
+
+    <div class="card">
+      <img class="hero-img" src="./images/theme-01.jpg" alt="主題一：春季睡眠與晝夜節律視覺化衛教圖卡" />
+      <blockquote class="classic">「春三月，此謂發陳，天地俱生，萬物以榮，夜臥早起，廣步於庭。」——《素問・四氣調神大論》</blockquote>
+    </div>
+
+    <div class="card">
+      <h2>民眾視角解說（給病人看）</h2>
+      <ul>
+        <li>春天日照變長，身體從冬天早睡晚起慢慢調整為規律早起，建議 23:00 前入睡，午間小睡 15–30 分鐘即可，避免白天睡太久越睡越累。</li>
+<li>臥室越單純越好：睡前放下手機與電視、調整適中溫濕度；枕頭與床墊選擇能貼合頸椎自然曲線的中等硬度。</li>
+<li>睡前情緒煩躁或早醒時，可輕按足背「太衝穴」、足底「湧泉穴」或手腕「神門穴」幫助放鬆身心。</li>
+      </ul>
+      <div class="alert-red"><strong>避雷提醒：</strong>嚴禁自行使用含重金屬汞之<strong>朱砂</strong>治噩夢；未熟雞蛋黃有沙門氏菌風險；長時間雙臂上舉睡姿若出現手麻應立即放下，絕非「自我療傷」。</div>
+    </div>
+
+    <div class="card">
+      <h2>醫者與醫師溝通視角（給醫師用）</h2>
+      <p>醫師評估春季失眠與早醒時，應先區分是單純作息調整不良、焦慮／抑鬱早醒，還是器質性睡眠呼吸中止症（OSA）。對痰濕肥胖或打鼾伴呼吸停頓者，務必轉介多項睡眠生理檢查（PSG）與 CPAP 評估，切勿以白蘿蔔湯或橘絡茶延誤確診。</p>
+      <div class="doctor-box">
+        <strong>門診示範衛教話術：</strong>
+        <p style="margin:6px 0 0;">「春天日照改變容易讓作息亂掉，我們先把睡前滑手機和晚吃宵夜的習慣收回來；但如果您晚上打鼾會突然沒聲音、白天開車想睡覺，這不只是『春困』，我們一定要幫您安排睡眠檢查確認呼吸道安全。」</p>
+      </div>
+    </div>
+
+    <div class="pager">
+      <a class="btn" href="./index.html">← 返回總覽</a>
+      <a class="btn primary" href="./theme-02.html">下一主題：春季飲食與養肝疏泄 →</a>
+    </div>
+
+    <footer class="disclaimer">
+      <strong>醫學免責聲明：</strong>本網頁內容依《黃帝內經・四季養生法》（第 1–50 頁）進行傳統養生整理與現代實證衛教轉譯，僅供健康資訊參考，<strong>不取代專業醫師診斷、處方與急症救治</strong>。慢性病患者、孕產婦、嬰幼兒或身體出現持續不適者，請務必諮詢醫師與營養師。
+    </footer>
+  </div>
+</body>
+</html>
